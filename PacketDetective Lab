@@ -1,0 +1,11 @@
+ name of lab
+platform
+🧩 Scenario Overview
+
+In September 2020, a Security Operations Center (SOC) detected suspicious activity originating from a user workstation. The alert was triggered due to unusual SMB protocol usage, which is often associated with lateral movement and remote administration abuse.
+scenario
+tools used
+leranings
+how did u solved 
+outcome 
+badge
