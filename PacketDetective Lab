@@ -1,11 +1,93 @@
- name of lab
-platform
-🧩 Scenario Overview
 
-In September 2020, a Security Operations Center (SOC) detected suspicious activity originating from a user workstation. The alert was triggered due to unusual SMB protocol usage, which is often associated with lateral movement and remote administration abuse.
-scenario
-tools used
-leranings
-how did u solved 
-outcome 
-badge
+## 🔖 Name of Lab
+
+**PacketDetective Lab**
+
+---
+
+## 🌐 Platform
+
+**CyberDefenders – Blue Team CTF (Network Forensics)**
+
+---
+
+## 🧩 Scenario
+
+In **September 2020**, a SOC team detected suspicious activity originating from a user workstation. The alert was triggered due to **abnormal SMB protocol usage**, which is often associated with lateral movement and remote administration abuse.
+
+Initial investigation suggested:
+
+* Possible compromise of a **privileged (Administrator) account**
+* Abuse of **SMB authentication and named pipes**
+* Use of **remote execution techniques**
+* Attempts to **erase traces and maintain persistence**
+
+The objective was to analyze multiple PCAP files to identify **Indicators of Compromise (IOCs)**, understand the **attacker’s tactics**, and reconstruct a **timeline of the intrusion**.
+
+---
+
+## 🛠️ Tools Used
+
+* **Wireshark** – Network traffic analysis and packet inspection
+
+---
+
+## 🎓 Learnings
+
+* Deep understanding of the **SMB protocol** and its authentication mechanisms
+* Learned how attackers exploit SMB for:
+
+  * Authentication abuse (NTLM)
+  * Remote command execution
+  * Privilege escalation
+  * Persistence
+* Learned how to identify and analyze **named pipes** in PCAP files
+* Improved ability to detect malicious activity using **Wireshark statistics and SMB flows**
+* Understood the importance of **timestamps** in building accurate attack timelines
+
+---
+
+## 🔍 How Did I Solve It?
+
+The investigation was performed by analyzing **three PCAP files**:
+
+### PCAP 1 – SMB Authentication & Defense Evasion
+
+* Used **Statistics → Conversations, Protocol Hierarchy, Capture File Properties**
+* Identified capture timeframe and dominant protocols
+* Observed SMB session establishment and **Administrator authentication**
+* Detected access to **Windows Event Logs**
+* Identified log-clearing behavior indicating **defense evasion**
+
+---
+
+### PCAP 2 – Named Pipes & Remote Execution
+
+* Focused on SMB **named pipe traffic**
+* Identified the **`atsvc` named pipe**
+* Observed file transfer and scheduled task execution activity
+
+---
+
+### PCAP 3 – Privilege Escalation & Persistence
+
+* Detected **privilege escalation** activity
+* Identified creation of a **backdoor account**
+* Observed usage of a **non-standard username** to maintain stealth
+* Identified a **specific executable** used for remote execution
+
+---
+
+## ✅ Outcome
+
+* Identified critical **Indicators of Compromise (IOCs)**
+* Gained hands-on experience in **SMB network forensics**
+* Strengthened SOC-level investigation skills
+
+---
+
+## 🏅 Badge
+
+https://cyberdefenders.org/blueteam-ctf-challenges/achievements/nitishapunmiya16406/packetdetective/
+ 
+
